@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Phone Frenzy! - A Fun Cartoon</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="theater">
+    <div class="screen" id="screen">
+
+      <!-- Title Card -->
+      <section class="scene scene-title active" data-scene="title">
+        <div class="sky"></div>
+        <h1 class="title-main">PHONE FRENZY!</h1>
+        <p class="title-sub">A very silly cartoon</p>
+        <div class="title-phone">
+          <div class="title-phone-body">
+            <div class="title-phone-screen">
+              <span class="big-emoji">📱</span>
+            </div>
+          </div>
+        </div>
+        <p class="press-play">Click PLAY to start ▶</p>
+      </section>
+
+      <!-- Scene 1: Happy Walk -->
+      <section class="scene scene-1" data-scene="1">
+        <div class="sky"></div>
+        <div class="sun"></div>
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="ground"></div>
+        <div class="tree tree-a"></div>
+        <div class="tree tree-b"></div>
+
+        <div class="kid kid-walk" id="kid1">
+          <div class="kid-head">
+            <div class="eye left"></div>
+            <div class="eye right"></div>
+            <div class="mouth smile"></div>
+          </div>
+          <div class="kid-body"></div>
+          <div class="kid-arm left"><div class="hand"></div></div>
+          <div class="kid-arm right">
+            <div class="hand">
+              <div class="mini-phone"></div>
+            </div>
+          </div>
+          <div class="kid-leg left"></div>
+          <div class="kid-leg right"></div>
+        </div>
+
+        <div class="speech-bubble bubble-1">
+          La la la~ just texting my friends 🎶
+        </div>
+      </section>
+
+      <!-- Scene 2: Notification Explosion -->
+      <section class="scene scene-2" data-scene="2">
+        <div class="sky dim"></div>
+        <div class="ground"></div>
+
+        <div class="kid kid-stand" id="kid2">
+          <div class="kid-head">
+            <div class="eye left wide"></div>
+            <div class="eye right wide"></div>
+            <div class="mouth o"></div>
+          </div>
+          <div class="kid-body"></div>
+          <div class="kid-arm left"><div class="hand"></div></div>
+          <div class="kid-arm right up">
+            <div class="hand">
+              <div class="big-phone shaking">
+                <div class="big-phone-screen">
+                  <div class="ding">DING!</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="kid-leg left"></div>
+          <div class="kid-leg right"></div>
+        </div>
+
+        <div class="emoji-burst">
+          <span class="emoji e1">📩</span>
+          <span class="emoji e2">❤️</span>
+          <span class="emoji e3">😂</span>
+          <span class="emoji e4">🔔</span>
+          <span class="emoji e5">👍</span>
+          <span class="emoji e6">🎉</span>
+          <span class="emoji e7">📸</span>
+          <span class="emoji e8">💬</span>
+          <span class="emoji e9">⭐</span>
+          <span class="emoji e10">🚨</span>
+        </div>
+
+        <div class="speech-bubble bubble-2">
+          Whoa! Why so many notifications?!
+        </div>
+      </section>
+
+      <!-- Scene 3: Phone Comes Alive -->
+      <section class="scene scene-3" data-scene="3">
+        <div class="sky"></div>
+        <div class="ground"></div>
+
+        <div class="kid kid-shock" id="kid3">
+          <div class="kid-head">
+            <div class="eye left wide"></div>
+            <div class="eye right wide"></div>
+            <div class="mouth o big"></div>
+          </div>
+          <div class="kid-body"></div>
+          <div class="kid-arm left out"><div class="hand"></div></div>
+          <div class="kid-arm right out"><div class="hand"></div></div>
+          <div class="kid-leg left"></div>
+          <div class="kid-leg right"></div>
+        </div>
+
+        <div class="alive-phone" id="alivePhone">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-eye p-left"></div>
+              <div class="phone-eye p-right"></div>
+              <div class="phone-mouth"></div>
+            </div>
+          </div>
+          <div class="phone-arm pa-left"></div>
+          <div class="phone-arm pa-right"></div>
+          <div class="phone-leg pl-left"></div>
+          <div class="phone-leg pl-right"></div>
+        </div>
+
+        <div class="speech-bubble bubble-3a">
+          FREEDOM!! 📱✨
+        </div>
+        <div class="speech-bubble bubble-3b">
+          Wait, my phone??!
+        </div>
+      </section>
+
+      <!-- Scene 4: The Chase -->
+      <section class="scene scene-4" data-scene="4">
+        <div class="sky"></div>
+        <div class="ground"></div>
+        <div class="cloud cloud-a fast"></div>
+        <div class="cloud cloud-b fast"></div>
+        <div class="tree tree-a moving"></div>
+        <div class="tree tree-b moving"></div>
+
+        <div class="alive-phone running" id="phoneRun">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-eye p-left"></div>
+              <div class="phone-eye p-right"></div>
+              <div class="phone-mouth laugh"></div>
+            </div>
+          </div>
+          <div class="phone-arm pa-left swing"></div>
+          <div class="phone-arm pa-right swing-r"></div>
+          <div class="phone-leg pl-left run"></div>
+          <div class="phone-leg pl-right run-r"></div>
+        </div>
+
+        <div class="kid kid-run" id="kidRun">
+          <div class="kid-head tilt">
+            <div class="eye left angry"></div>
+            <div class="eye right angry"></div>
+            <div class="mouth growl"></div>
+          </div>
+          <div class="kid-body"></div>
+          <div class="kid-arm left swing"><div class="hand"></div></div>
+          <div class="kid-arm right swing-r"><div class="hand"></div></div>
+          <div class="kid-leg left run"></div>
+          <div class="kid-leg right run-r"></div>
+        </div>
+
+        <div class="banana"></div>
+
+        <div class="speech-bubble bubble-4">
+          Come back here, you sneaky phone!! 😤
+        </div>
+      </section>
+
+      <!-- Scene 5: The Slip -->
+      <section class="scene scene-5" data-scene="5">
+        <div class="sky"></div>
+        <div class="ground"></div>
+
+        <div class="alive-phone slipping" id="phoneSlip">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-eye p-left dizzy"></div>
+              <div class="phone-eye p-right dizzy"></div>
+              <div class="phone-mouth shock"></div>
+            </div>
+          </div>
+          <div class="phone-arm pa-left flail"></div>
+          <div class="phone-arm pa-right flail-r"></div>
+          <div class="phone-leg pl-left up"></div>
+          <div class="phone-leg pl-right up-r"></div>
+        </div>
+
+        <div class="banana center"></div>
+
+        <div class="stars">
+          <span class="star s1">✦</span>
+          <span class="star s2">✧</span>
+          <span class="star s3">✦</span>
+          <span class="star s4">★</span>
+        </div>
+
+        <div class="speech-bubble bubble-5">
+          WHOA-OAH-OAH! 💫
+        </div>
+      </section>
+
+      <!-- Scene 6: Friends Forever -->
+      <section class="scene scene-6" data-scene="6">
+        <div class="sky sunset"></div>
+        <div class="sun setting"></div>
+        <div class="ground"></div>
+
+        <div class="kid kid-happy" id="kidEnd">
+          <div class="kid-head">
+            <div class="eye left happy"></div>
+            <div class="eye right happy"></div>
+            <div class="mouth bigsmile"></div>
+          </div>
+          <div class="kid-body"></div>
+          <div class="kid-arm left"><div class="hand"></div></div>
+          <div class="kid-arm right hug">
+            <div class="hand"></div>
+          </div>
+          <div class="kid-leg left"></div>
+          <div class="kid-leg right"></div>
+        </div>
+
+        <div class="alive-phone happy-phone" id="phoneEnd">
+          <div class="phone-body">
+            <div class="phone-screen">
+              <div class="phone-eye p-left happy"></div>
+              <div class="phone-eye p-right happy"></div>
+              <div class="phone-mouth smile"></div>
+            </div>
+          </div>
+          <div class="phone-arm pa-left wave"></div>
+          <div class="phone-arm pa-right"></div>
+          <div class="phone-leg pl-left"></div>
+          <div class="phone-leg pl-right"></div>
+        </div>
+
+        <div class="hearts">
+          <span class="heart h1">❤️</span>
+          <span class="heart h2">💛</span>
+          <span class="heart h3">💚</span>
+        </div>
+
+        <div class="speech-bubble bubble-6">
+          Best friends. But maybe... less screen time? 😄
+        </div>
+
+        <h2 class="the-end">The End 🎬</h2>
+      </section>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button id="playBtn" class="btn primary">▶ PLAY</button>
+      <button id="replayBtn" class="btn">↻ REPLAY</button>
+      <button id="muteBtn" class="btn">🔊 SOUND ON</button>
+      <div class="scene-indicator">
+        <span id="sceneLabel">Title</span>
+      </div>
+    </div>
+
+    <p class="footer-note">A silly browser cartoon · animated with HTML, CSS &amp; JavaScript</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
